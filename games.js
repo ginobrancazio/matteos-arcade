@@ -8,17 +8,20 @@
   3. Add a picture of it (4:3):    games/my-new-game/cover.jpg
   4. Copy a block below, change the words, and save.
 
+  If the game keeps a best score in this site's localStorage, add a line such as
+    bestScoreKey: 'myGame.best'
+  and the cabinet shows it. (Skyline Patrol can't: it runs on another website.)
+
   The first game in the list gets the first cabinet.
 */
 const GAMES = [
   {
     slug: 'skyline-patrol',              // the folder name inside games/
     title: 'Skyline Patrol',             // goes on the lit-up sign
-    about: 'Fly a jet between neon towers and knock the hijacked delivery drones out of the sky.',
+    about: 'Fly a jet through a neon city and stop GLITCH’s drones, on your own or with friends.',
     controls: ['Keyboard', 'Mouse', 'Touch', 'Gamepad'],
     cabinet: '#12908f',                  // main cabinet colour
     trim: '#ffb48a',                     // stripes and control panel
     added: '2026-12-28',                 // shows a "New" sticker for 30 days
-    bestScoreKey: 'skylinePatrol.best'   // where the game saves the best score (leave out if it doesn't)
   },
 ];
